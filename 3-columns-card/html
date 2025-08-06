@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link  rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Lexend+Deca:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <div class="Rectangle">
+        <div class="sedans">
+            <div class="group-sedans">
+                <div class="oval-sedans">
+                    <div class="combinad-sedans">
+                        <img src="./img/Combined Shape.png">
+                    </div>
+                </div>
+            </div>
+
+            <div class="Title-sedans poppins-bold">Sedans</div>
+            <div class="Text-sedans poppins-regular">Choose a sedan for its affordability and excellent fuel economy. Ideal for cruising in the city or on your next road trip.</div>
+            <div class="Btn-sedans">Learn More</div>
+        </div>
+
+        <div class="suvs">
+             <div class="group-suvs">
+                <div class="oval-suvs">
+                    <div class="combinad-suvs">
+                        <img src="./img/Combined Shape 2.png">
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="Title-suvs poppins-bold">SUVS</div>
+            <div class="Text-suvs poppins-regular">Take an SUV for its spacious interior, power, and versatility. Perfect for your next family vacation and off-road adventures.</div>
+            <div class="Btn-suvs">Learn More</div>
+        </div>
+
+        <div class="luxury">
+            <div class="group-luxury">
+                <div class="oval-luxury">
+                    <div class="combinad-luxury">
+                        <img src="./img/Combined Shape3.png">
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="Title-luxury poppins-bold">Luxury</div>
+            <div class="Text-luxury poppins-regular">Cruise in the best car brands without the bloated prices. Enjoy the enhanced comfort of a luxury rental and arrive in style. </div>
+            <div class="Btn-luxury">Learn More</div>
+        </div>
+    </div>
+</body>
+</html>

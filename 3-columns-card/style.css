@@ -1,0 +1,268 @@
+*{
+    box-sizing: border-box;
+}
+body,h1,h2,h3,p{
+    margin: 0;
+}
+
+:root {
+  --font-family: "Lexend Deca", sans-serif;
+  --second-family: "Big Shoulders Display", sans-serif;
+}
+
+/* 
+для текста */
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* для Заголовків */
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.Rectangle{
+    width: 920px;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    border-radius: 8px;
+    overflow: hidden; 
+}
+
+.sedans{
+    height: 500px;
+    width: 307px;
+    background-color: #E28625;
+    position: relative;
+}
+
+.oval-sedans{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: hsla(0, 0%, 0%, 0.212);
+    position: relative;
+    top: 48px;
+    left: 48px;
+    
+}
+.combinad-sedans{
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    transform: translate(-50%,-50%);
+}
+
+.Title-sedans{
+    width: 99px;
+    height: 48px;
+    color: #FFFFFF;
+    top: 123px;
+    left: 48px;
+    position: absolute;
+    font-weight: 700;
+    font-size: 40px;
+    text-transform: uppercase;
+
+    font-family: var(--second-family);
+     /* как это шрифт нормально подключить */
+}
+
+.Text-sedans{
+    width: 212px;
+    height: 125px;
+    color: #FFFFFF;
+    top: 196px;
+    left: 47px;
+    position: absolute;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 167%;
+    color: #fff;
+    opacity: 0.75;
+    --font-family: "Lexend Deca", sans-serif;
+}
+
+.Btn-sedans{
+    width: 146px;
+    height: 48px;
+    border-radius: 50px;
+    background-color: #E28625;
+    border: 1px solid  #F2F2F2;
+    color: #F2F2F2;
+    top: 404px;
+    left: 47px;
+    position: absolute;
+    line-height: 48px;
+    text-align: center;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 25px;
+    padding-block-start: 11px;
+    padding-block-end: 12px;
+}
+
+
+
+/* друга секція */
+.suvs{
+    background-color: #006971;
+    height: 500px;
+    width: 307px;
+    position: relative;
+}
+.oval-suvs{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: hsla(0, 0%, 0%, 0.212);
+    position: relative;
+    top: 48px;
+    left: 48px;
+    
+}
+.combinad-suvs{
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    transform: translate(-50%,-50%);
+}
+
+.Title-suvs{
+    width: 99px;
+    height: 48px;
+    color: #FFFFFF;
+    top: 123px;
+    left: 48px;
+    position: absolute;
+    font-weight: 700;
+    font-size: 40px;
+    text-transform: uppercase;
+
+    font-family: var(--second-family);
+     /* как это шрифт нормально подключить */
+}
+
+.Text-suvs{
+    width: 212px;
+    height: 125px;
+    color: #FFFFFF;
+    top: 196px;
+    left: 47px;
+    position: absolute;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 167%;
+    color: #fff;
+    opacity: 0.75;
+    --font-family: "Lexend Deca", sans-serif;
+}
+
+.Btn-suvs{
+    width: 146px;
+    height: 48px;
+    border-radius: 50px;
+    background-color: #006971;
+    border: 1px solid  #F2F2F2;
+    color: #F2F2F2;
+    top: 404px;
+    left: 47px;
+    position: absolute;
+    line-height: 48px;
+    text-align: center;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 25px;
+    padding-block-start: 11px;
+    padding-block-end: 12px;
+   
+}
+
+
+
+
+/* третя секція */
+.luxury{
+    background-color: #004140;
+    height: 500px;
+    width: 307px;
+    position: relative;
+}
+
+.oval-luxury{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: hsla(0, 0%, 0%, 0.212);
+    position: relative;
+    top: 48px;
+    left: 48px;
+    
+}
+.combinad-luxury{
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    transform: translate(-50%,-50%);
+}
+
+.Title-luxury{
+    width: 99px;
+    height: 48px;
+    color: #FFFFFF;
+    top: 123px;
+    left: 48px;
+    position: absolute;
+    font-weight: 700;
+    font-size: 40px;
+    text-transform: uppercase;
+
+    font-family: var(--second-family);
+     /* как это шрифт нормально подключить */
+}
+
+.Text-luxury{
+    width: 212px;
+    height: 125px;
+    color: #FFFFFF;
+    top: 196px;
+    left: 47px;
+    position: absolute;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 167%;
+    color: #fff;
+    opacity: 0.75;
+    --font-family: "Lexend Deca", sans-serif;
+}
+
+.Btn-luxury{
+    width: 146px;
+    height: 48px;
+    border-radius: 50px;
+    background-color: #004140;
+    border: 1px solid  #F2F2F2;
+    color: #F2F2F2;
+    top: 404px;
+    left: 47px;
+    position: absolute;
+    line-height: 48px;
+    text-align: center;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 25px;
+    padding-block-start: 11px;
+    padding-block-end: 12px;
+   
+}
